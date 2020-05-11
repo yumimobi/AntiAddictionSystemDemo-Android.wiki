@@ -1,0 +1,1 @@
+[See the Chinese Guide](https://github.com/yumimobi/AntiAddictionSystemDemo-Android/blob/master/README.md)
