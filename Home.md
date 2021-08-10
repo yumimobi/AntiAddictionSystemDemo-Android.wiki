@@ -20,18 +20,22 @@ add AntiAddictionSystem SDK adapters dependencies.
 ```groovy
 dependencies {
     // AntiAddictionSDK
-    implementation "com.zplay.sdk:antiaddiction:1.0.0"
+    implementation "com.yumimobi.ads.sdk:antiaddiction:1.1.1"
 ｝
 ```
 
-## 2.2 Eclipse 
+add maven central to project build.gradle
 
-**Download and add AntiAddictionSystem Eclipse SDK：**
+```groovy
+allprojects {
+    repositories {
+        mavenCentral()
+        maven { url 'https://repo1.maven.org/maven2/' }
+    }
+}
+```
 
->[Eclipse SDK 下载](https://github.com/yumimobi/AntiAddictionSystemDemo-Android/blob/master/eclipseSDK/AntiAddictionSDK.zip)
-
-
-## 2.3 Proguard
+## 2.2 Proguard
 
 If your project turn on minifyEnabled, add the following to the proguard file.
 
