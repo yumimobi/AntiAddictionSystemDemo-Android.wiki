@@ -20,7 +20,7 @@ add AntiAddictionSystem SDK adapters dependencies.
 ```groovy
 dependencies {
     // AntiAddictionSDK
-    implementation "com.yumimobi.ads.sdk:antiaddiction:1.1.1"
+    implementation "com.yumimobi.ads.sdk:antiaddiction:1.1.2"
 ｝
 ```
 
@@ -85,6 +85,11 @@ loginCallback = new ZplayLoginCallback() {
     @Override
     public void loginFail() {
          // Tells the delegate that user login failed.
+    }
+
+    @Override
+    public void onSwitch() {
+         //switch login
     }
 };
 
