@@ -20,7 +20,7 @@ add AntiAddictionSystem SDK adapters dependencies.
 ```groovy
 dependencies {
     // AntiAddictionSDK
-    implementation "com.yumimobi.ads.sdk:antiaddiction:1.2.0"
+    implementation "com.yumimobi.ads.sdk:antiaddiction:1.2.1"
 ｝
 ```
 
